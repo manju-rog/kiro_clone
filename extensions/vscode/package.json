@@ -8,10 +8,22 @@
     "vscode": "^1.85.0"
   },
   "categories": [
+    "AI",
+    "Programming Languages",
     "Other"
   ],
+  "keywords": [
+    "ai",
+    "code generation",
+    "llm",
+    "assistant",
+    "spec-driven development"
+  ],
   "activationEvents": [
-    "onStartupFinished"
+    "onStartupFinished",
+    "workspaceContains:**/.kiro/specs/**",
+    "onCommand:forge.openChat",
+    "onCommand:forge.createSpec"
   ],
   "main": "./dist/extension.js",
   "contributes": {
@@ -19,22 +31,353 @@
       {
         "command": "forge.openChat",
         "title": "Open Forge Chat",
-        "category": "Forge"
+        "category": "Forge",
+        "icon": "$(comment-discussion)"
       },
       {
         "command": "forge.createSpec",
         "title": "Create New Spec",
+        "category": "Forge",
+        "icon": "$(file-add)"
+      },
+      {
+        "command": "forge.refreshSpecs",
+        "title": "Refresh Specs",
+        "category": "Forge",
+        "icon": "$(refresh)"
+      },
+      {
+        "command": "forge.openSpec",
+        "title": "Open Spec",
         "category": "Forge"
+      },
+      {
+        "command": "forge.executeTask",
+        "title": "Execute Task",
+        "category": "Forge",
+        "icon": "$(play)"
+      },
+      {
+        "command": "forge.openDiffViewer",
+        "title": "Open Diff Viewer",
+        "category": "Forge",
+        "icon": "$(diff)"
+      },
+      {
+        "command": "forge.openHookManager",
+        "title": "Open Hook Manager",
+        "category": "Forge",
+        "icon": "$(gear)"
+      },
+      {
+        "command": "forge.openTelemetry",
+        "title": "Open Telemetry Dashboard",
+        "category": "Forge",
+        "icon": "$(graph)"
+      },
+      {
+        "command": "forge.switchModel",
+        "title": "Switch Model",
+        "category": "Forge",
+        "icon": "$(arrow-swap)"
+      },
+      {
+        "command": "forge.demo.todo",
+        "title": "Demo: Todo App Walkthrough",
+        "category": "Forge",
+        "icon": "$(rocket)"
+      },
+      {
+        "command": "forge.spec.approve",
+        "title": "Approve Document",
+        "category": "Forge",
+        "icon": "$(check)"
+      },
+      {
+        "command": "forge.spec.reject",
+        "title": "Reject Document",
+        "category": "Forge",
+        "icon": "$(close)"
+      },
+      {
+        "command": "forge.spec.requestApproval",
+        "title": "Request Approval",
+        "category": "Forge",
+        "icon": "$(request-changes)"
+      },
+      {
+        "command": "forge.spec.generate",
+        "title": "Generate Document",
+        "category": "Forge",
+        "icon": "$(add)"
+      },
+      {
+        "command": "forge.task.start",
+        "title": "Start Task",
+        "category": "Forge",
+        "icon": "$(play)"
+      },
+      {
+        "command": "forge.task.executeBatch",
+        "title": "Execute Selected Tasks",
+        "category": "Forge",
+        "icon": "$(run-all)"
+      },
+      {
+        "command": "forge.task.executeNext",
+        "title": "Execute Next Task",
+        "category": "Forge",
+        "icon": "$(arrow-right)"
+      },
+      {
+        "command": "forge.task.showProgress",
+        "title": "Show Task Progress",
+        "category": "Forge",
+        "icon": "$(graph)"
+      },
+      {
+        "command": "forge.diff.showPatch",
+        "title": "Show Patch in Diff Viewer",
+        "category": "Forge",
+        "icon": "$(diff)"
+      },
+      {
+        "command": "forge.diff.approvePatch",
+        "title": "Approve Patch",
+        "category": "Forge",
+        "icon": "$(check)"
+      },
+      {
+        "command": "forge.diff.rejectPatch",
+        "title": "Reject Patch",
+        "category": "Forge",
+        "icon": "$(close)"
+      },
+      {
+        "command": "forge.diff.openFileComparison",
+        "title": "Open File Comparison",
+        "category": "Forge",
+        "icon": "$(diff)"
       }
     ],
     "views": {
-      "explorer": [
+      "forge-explorer": [
+        {
+          "id": "forge.chat",
+          "name": "Chat",
+          "type": "webview",
+          "when": "forge:isActive"
+        },
         {
           "id": "forge.specs",
-          "name": "Forge Specs",
-          "when": "workspaceHasForgeSpecs"
+          "name": "Specs",
+          "when": "forge:hasWorkspace"
+        },
+        {
+          "id": "forge.tasks",
+          "name": "Tasks",
+          "when": "forge:hasActiveSpec"
+        },
+        {
+          "id": "forge.hooks",
+          "name": "Hooks",
+          "when": "forge:hasWorkspace"
+        },
+        {
+          "id": "forge.diffViewer",
+          "name": "Code Review",
+          "type": "webview",
+          "when": "forge:hasPendingChanges"
         }
       ]
+    },
+    "viewsContainers": {
+      "activitybar": [
+        {
+          "id": "forge-explorer",
+          "title": "Forge",
+          "icon": "$(robot)"
+        }
+      ]
+    },
+    "menus": {
+      "commandPalette": [
+        {
+          "command": "forge.openChat",
+          "when": "forge:isActive"
+        },
+        {
+          "command": "forge.createSpec",
+          "when": "forge:hasWorkspace"
+        },
+        {
+          "command": "forge.refreshSpecs",
+          "when": "forge:hasWorkspace"
+        },
+        {
+          "command": "forge.executeTask",
+          "when": "forge:hasActiveTask"
+        },
+        {
+          "command": "forge.openDiffViewer",
+          "when": "forge:hasPendingChanges"
+        },
+        {
+          "command": "forge.diff.showPatch",
+          "when": "forge:hasPendingChanges"
+        },
+        {
+          "command": "forge.diff.approvePatch",
+          "when": "forge:hasPendingChanges"
+        },
+        {
+          "command": "forge.diff.rejectPatch",
+          "when": "forge:hasPendingChanges"
+        },
+        {
+          "command": "forge.openHookManager",
+          "when": "forge:hasWorkspace"
+        },
+        {
+          "command": "forge.openTelemetry",
+          "when": "forge:isActive"
+        },
+        {
+          "command": "forge.switchModel",
+          "when": "forge:isActive"
+        }
+      ],
+      "view/title": [
+        {
+          "command": "forge.refreshSpecs",
+          "when": "view == forge.specs",
+          "group": "navigation"
+        },
+        {
+          "command": "forge.createSpec",
+          "when": "view == forge.specs",
+          "group": "navigation"
+        }
+      ],
+      "view/item/context": [
+        {
+          "command": "forge.openSpec",
+          "when": "view == forge.specs && viewItem == spec",
+          "group": "inline"
+        },
+        {
+          "command": "forge.spec.generate",
+          "when": "view == forge.specs && viewItem == spec",
+          "group": "inline"
+        },
+        {
+          "command": "forge.spec.approve",
+          "when": "view == forge.specs && viewItem == spec-document",
+          "group": "approval@1"
+        },
+        {
+          "command": "forge.spec.reject",
+          "when": "view == forge.specs && viewItem == spec-document",
+          "group": "approval@2"
+        },
+        {
+          "command": "forge.spec.requestApproval",
+          "when": "view == forge.specs && viewItem == spec-document",
+          "group": "approval@3"
+        },
+        {
+          "command": "forge.task.start",
+          "when": "view == forge.tasks && viewItem == task-ready",
+          "group": "inline"
+        },
+        {
+          "command": "forge.task.executeNext",
+          "when": "view == forge.tasks && viewItem == spec-tasks",
+          "group": "inline"
+        },
+        {
+          "command": "forge.executeTask",
+          "when": "view == forge.tasks && viewItem == task",
+          "group": "inline"
+        }
+      ],
+      "view/item/context": [
+        {
+          "command": "forge.demo.todo",
+          "when": "view == forge.tasks && viewItem == task",
+          "group": "navigation@1"
+        },
+        {
+          "command": "forge.openDiffViewer",
+          "when": "view == forge.tasks && viewItem == task",
+          "group": "navigation@2"
+        }
+      ]
+    },
+    "configuration": {
+      "title": "Forge IDE",
+      "properties": {
+        "forge.orchestrator.host": {
+          "type": "string",
+          "default": "localhost",
+          "description": "Orchestrator service host"
+        },
+        "forge.orchestrator.port": {
+          "type": "number",
+          "default": 3030,
+          "description": "Orchestrator service port"
+        },
+        "forge.orchestrator.protocol": {
+          "type": "string",
+          "enum": ["http", "https"],
+          "default": "http",
+          "description": "Orchestrator service protocol"
+        },
+        "forge.models.defaultProvider": {
+          "type": "string",
+          "enum": ["anthropic", "openai", "google", "ollama"],
+          "default": "google",
+          "description": "Default model provider"
+        },
+        "forge.models.defaultModel": {
+          "type": "string",
+          "default": "gemini-1.5-pro",
+          "description": "Default model name"
+        },
+        "forge.chat.autoScroll": {
+          "type": "boolean",
+          "default": true,
+          "description": "Auto-scroll chat to bottom on new messages"
+        },
+        "forge.chat.showContext": {
+          "type": "boolean",
+          "default": true,
+          "description": "Show context information in chat"
+        },
+        "forge.specs.autoRefresh": {
+          "type": "boolean",
+          "default": true,
+          "description": "Auto-refresh specs when files change"
+        },
+        "forge.tasks.showProgress": {
+          "type": "boolean",
+          "default": true,
+          "description": "Show task progress indicators"
+        },
+        "forge.telemetry.enabled": {
+          "type": "boolean",
+          "default": true,
+          "description": "Enable telemetry collection"
+        },
+        "forge.security.redZonePaths": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "default": [".env*", "*.key", "*.pem", "secrets/**"],
+          "description": "Paths to exclude from AI processing"
+        }
+      }
     }
   },
   "scripts": {
@@ -49,7 +392,7 @@
     "vscode:prepublish": "npm run build"
   },
   "dependencies": {
-    "@forge/core": "*"
+    "@forge/core": "workspace:*"
   },
   "devDependencies": {
     "@types/vscode": "^1.85.0",

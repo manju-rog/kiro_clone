@@ -108,3 +108,1048 @@
 2025-08-26T15:26:03.233406Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
 2025-08-26T15:26:12.624319Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".husky/pre-commit")}
 2025-08-26T15:26:12.624418Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-08-26T15:26:37.823932Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".kiro/specs/agentic-ide-forge/requirements.md"), AnchoredSystemPathBuf(".kiro/specs/agentic-ide-forge/design.md"), AnchoredSystemPathBuf(".kiro/specs/agentic-ide-forge/tasks.md")}
+2025-08-26T15:26:37.824006Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-08-26T15:26:37.923394Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/models/tsconfig.json"), AnchoredSystemPathBuf("packages/models/package.json"), AnchoredSystemPathBuf("extensions/vscode/tsconfig.json"), AnchoredSystemPathBuf("README.md"), AnchoredSystemPathBuf("extensions/vscode/package.json"), AnchoredSystemPathBuf("packages/core/tsconfig.json"), AnchoredSystemPathBuf("package.json"), AnchoredSystemPathBuf("packages/core/package.json")}
+2025-08-26T15:26:37.923410Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(All)
+2025-08-26T15:26:38.024125Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("services/sandbox-runner/tsconfig.json"), AnchoredSystemPathBuf("services/orchestrator/tsconfig.json"), AnchoredSystemPathBuf("turbo.json"), AnchoredSystemPathBuf("tsconfig.json"), AnchoredSystemPathBuf("services/indexer/package.json"), AnchoredSystemPathBuf("services/indexer/tsconfig.json"), AnchoredSystemPathBuf("services/orchestrator/package.json"), AnchoredSystemPathBuf("services/sandbox-runner/package.json")}
+2025-08-26T15:26:38.024151Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(All)
+2025-08-26T15:26:38.322803Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/index.test.ts"), AnchoredSystemPathBuf("packages/core/src/index.ts"), AnchoredSystemPathBuf("eslint.config.js"), AnchoredSystemPathBuf("packages/core/src/types/index.ts"), AnchoredSystemPathBuf("packages/core/src/schemas/index.ts"), AnchoredSystemPathBuf("extensions/vscode/webpack.config.js"), AnchoredSystemPathBuf("extensions/vscode/src/extension.ts")}
+2025-08-26T15:26:38.322814Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("forge-ide-vscode"), path: AnchoredSystemPathBuf("extensions/vscode") }, WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }, WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-08-26T15:26:38.423522Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("services/orchestrator/src/index.ts"), AnchoredSystemPathBuf("services/sandbox-runner/src/index.ts"), AnchoredSystemPathBuf("vitest.config.ts"), AnchoredSystemPathBuf("packages/models/src/providers/index.ts"), AnchoredSystemPathBuf("packages/models/src/types/index.ts"), AnchoredSystemPathBuf("services/indexer/src/index.ts"), AnchoredSystemPathBuf("packages/models/src/index.ts")}
+2025-08-26T15:26:38.423541Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/models"), path: AnchoredSystemPathBuf("packages/models") }, WorkspacePackage { name: Other("@forge/indexer"), path: AnchoredSystemPathBuf("services/indexer") }, WorkspacePackage { name: Other("@forge/orchestrator"), path: AnchoredSystemPathBuf("services/orchestrator") }, WorkspacePackage { name: Other("@forge/sandbox-runner"), path: AnchoredSystemPathBuf("services/sandbox-runner") }, WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-08-26T15:26:46.226168Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".gitignore")}
+2025-08-26T15:26:46.226219Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-08-26T15:26:58.724352Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("services/sandbox-runner/dist"), AnchoredSystemPathBuf("extensions/vscode/dist"), AnchoredSystemPathBuf("services/orchestrator/dist"), AnchoredSystemPathBuf("services/indexer/dist"), AnchoredSystemPathBuf("packages/core/dist"), AnchoredSystemPathBuf("packages/models/dist")}
+2025-08-26T15:26:58.724392Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/orchestrator"), path: AnchoredSystemPathBuf("services/orchestrator") }, WorkspacePackage { name: Other("@forge/models"), path: AnchoredSystemPathBuf("packages/models") }, WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }, WorkspacePackage { name: Other("@forge/sandbox-runner"), path: AnchoredSystemPathBuf("services/sandbox-runner") }, WorkspacePackage { name: Other("@forge/indexer"), path: AnchoredSystemPathBuf("services/indexer") }, WorkspacePackage { name: Other("forge-ide-vscode"), path: AnchoredSystemPathBuf("extensions/vscode") }}))
+2025-08-26T15:26:58.724440Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-08-26T15:26:58.724487Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-08-26T15:26:58.726345Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-08-26T15:26:58.726354Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-08-26T15:26:58.726360Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-08-26T15:26:58.726364Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-08-26T15:27:07.624116Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("services/sandbox-runner/dist"), AnchoredSystemPathBuf("services/indexer/dist")}
+2025-08-26T15:27:07.624147Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/indexer"), path: AnchoredSystemPathBuf("services/indexer") }, WorkspacePackage { name: Other("@forge/sandbox-runner"), path: AnchoredSystemPathBuf("services/sandbox-runner") }}))
+2025-08-26T15:27:07.624170Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-08-26T15:27:07.624185Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-08-26T15:27:07.723439Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("services/orchestrator/dist"), AnchoredSystemPathBuf("packages/core/dist")}
+2025-08-26T15:27:07.723449Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }, WorkspacePackage { name: Other("@forge/orchestrator"), path: AnchoredSystemPathBuf("services/orchestrator") }}))
+2025-08-26T15:27:07.728570Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-08-26T15:27:07.728583Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-08-26T15:27:08.522833Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/models/dist")}
+2025-08-26T15:27:08.522849Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/models"), path: AnchoredSystemPathBuf("packages/models") }}))
+2025-08-26T15:27:08.522922Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-08-26T15:27:09.424145Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("extensions/vscode/dist")}
+2025-08-26T15:27:09.424160Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("forge-ide-vscode"), path: AnchoredSystemPathBuf("extensions/vscode") }}))
+2025-08-26T15:27:09.424177Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-08-26T15:27:22.724866Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".kiro/specs/agentic-ide-forge/tasks.md")}
+2025-08-26T15:27:22.724891Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-08-26T15:27:37.526098Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("tsconfig.json")}
+2025-08-26T15:27:37.526116Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-08-26T15:27:38.224503Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".kiro/specs/agentic-ide-forge/tasks.md")}
+2025-08-26T15:27:38.224512Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-08-26T15:27:50.124430Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".kiro/specs/agentic-ide-forge/tasks.md")}
+2025-08-26T15:27:50.124457Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-08-26T15:28:01.024056Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".kiro/specs/agentic-ide-forge/tasks.md")}
+2025-08-26T15:28:01.024132Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-08-26T15:28:43.425489Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/types/index.ts")}
+2025-08-26T15:28:43.425658Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T15:29:20.024540Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/types/index.ts")}
+2025-08-26T15:29:20.024599Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T15:30:03.925684Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/types/index.ts")}
+2025-08-26T15:30:03.925838Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T15:30:16.126433Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/types/index.test.ts")}
+2025-08-26T15:30:16.126463Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T15:30:49.524575Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/types/index.test.ts")}
+2025-08-26T15:30:49.524594Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T15:31:32.331254Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/types/index.ts")}
+2025-08-26T15:31:32.333080Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T15:32:06.926664Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".kiro/specs/agentic-ide-forge/tasks.md")}
+2025-08-26T15:32:06.926702Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-08-26T15:32:24.726534Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".kiro/specs/agentic-ide-forge/tasks.md")}
+2025-08-26T15:32:24.726569Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-08-26T15:32:34.227739Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".kiro/specs/agentic-ide-forge/tasks.md")}
+2025-08-26T15:32:34.227759Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-08-26T15:32:34.329945Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".kiro/specs/agentic-ide-forge/tasks.md")}
+2025-08-26T15:32:34.329959Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-08-26T15:32:34.427455Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".kiro/specs/agentic-ide-forge/tasks.md")}
+2025-08-26T15:32:34.427469Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-08-26T15:32:40.227165Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".kiro/specs/agentic-ide-forge/tasks.md")}
+2025-08-26T15:32:40.227201Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-08-26T15:32:54.828137Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".kiro/specs/agentic-ide-forge/tasks.md")}
+2025-08-26T15:32:54.828172Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-08-26T15:33:01.828094Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/package.json")}
+2025-08-26T15:33:01.828368Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T15:33:06.327574Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/database/index.ts"), AnchoredSystemPathBuf("packages/core/src/database")}
+2025-08-26T15:33:06.327581Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T15:33:07.128275Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/database/index.ts")}
+2025-08-26T15:33:07.128304Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T15:33:12.427934Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/database/schema.ts")}
+2025-08-26T15:33:12.427944Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T15:33:44.027918Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/database/schema.ts")}
+2025-08-26T15:33:44.027956Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T15:33:48.927171Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/database/connection.ts")}
+2025-08-26T15:33:48.927181Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T15:34:12.628671Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/database/connection.ts")}
+2025-08-26T15:34:12.628705Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T15:34:17.529148Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/database/migrations.ts")}
+2025-08-26T15:34:17.529157Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T15:34:48.054387Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/database/migrations.ts")}
+2025-08-26T15:34:48.055619Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T15:34:54.027312Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/database/repositories/index.ts"), AnchoredSystemPathBuf("packages/core/src/database/repositories")}
+2025-08-26T15:34:54.027339Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T15:34:55.637472Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/database/repositories/index.ts")}
+2025-08-26T15:34:55.637710Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T15:35:00.329022Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/database/repositories/base.ts")}
+2025-08-26T15:35:00.329080Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T15:35:21.928671Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/database/repositories/base.ts")}
+2025-08-26T15:35:21.928743Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T15:35:26.628498Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/database/repositories/session.ts")}
+2025-08-26T15:35:26.628517Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T15:35:44.229403Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/database/repositories/session.ts")}
+2025-08-26T15:35:44.229501Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T15:35:49.129169Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/database/repositories/telemetry.ts")}
+2025-08-26T15:35:49.129183Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T15:36:21.628545Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/database/repositories/telemetry.ts")}
+2025-08-26T15:36:21.628569Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T15:36:37.929546Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/database/repositories/telemetry.ts")}
+2025-08-26T15:36:37.929573Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T15:36:43.328581Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/database/repositories/spec.ts")}
+2025-08-26T15:36:43.328604Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T15:36:49.659102Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/database/repositories/spec.ts")}
+2025-08-26T15:36:49.659284Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T15:37:05.954969Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/database/repositories/spec.ts")}
+2025-08-26T15:37:05.955011Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T15:37:11.629747Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/database/repositories/task.ts")}
+2025-08-26T15:37:11.629766Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T15:37:19.529176Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/database/repositories/task.ts")}
+2025-08-26T15:37:19.529284Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T15:37:42.139487Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/database/repositories/task.ts")}
+2025-08-26T15:37:42.139517Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T15:37:47.042940Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/database/repositories/hook.ts")}
+2025-08-26T15:37:47.043011Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T15:37:54.328492Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/database/repositories/hook.ts")}
+2025-08-26T15:37:54.328536Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T15:38:16.345340Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/database/repositories/hook.ts")}
+2025-08-26T15:38:16.345380Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T15:38:22.929444Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/database/repositories/cost.ts")}
+2025-08-26T15:38:22.929465Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T15:38:30.033807Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/database/repositories/cost.ts")}
+2025-08-26T15:38:30.033828Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T15:38:51.130211Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/database/repositories/cost.ts")}
+2025-08-26T15:38:51.130235Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T15:38:58.829988Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/index.ts")}
+2025-08-26T15:38:58.830028Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T15:39:05.029746Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/database/connection.test.ts")}
+2025-08-26T15:39:05.029761Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T15:39:17.144200Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/database/connection.test.ts")}
+2025-08-26T15:39:17.144231Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T15:39:23.529589Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/database/migrations.test.ts")}
+2025-08-26T15:39:23.529604Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T15:39:31.829202Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/database/migrations.test.ts")}
+2025-08-26T15:39:31.829224Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T15:39:37.638078Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/database/repositories/session.test.ts")}
+2025-08-26T15:39:37.638121Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T15:39:51.829228Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/database/repositories/session.test.ts")}
+2025-08-26T15:39:51.829247Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T15:40:55.755921Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/package.json")}
+2025-08-26T15:40:55.756594Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T15:41:05.131125Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/database/connection.ts")}
+2025-08-26T15:41:05.131156Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T15:41:11.630696Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/database/connection.ts")}
+2025-08-26T15:41:11.630704Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T15:41:17.829845Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/database/connection.ts")}
+2025-08-26T15:41:17.829855Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T15:41:24.829577Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/database/connection.ts")}
+2025-08-26T15:41:24.829595Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T15:41:31.330242Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/database/connection.ts")}
+2025-08-26T15:41:31.330252Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T15:41:37.431314Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/database/connection.ts")}
+2025-08-26T15:41:37.431325Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T15:41:42.530064Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/database/connection.ts")}
+2025-08-26T15:41:42.530074Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T15:41:48.031041Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/database/connection.ts")}
+2025-08-26T15:41:48.031064Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T15:41:54.732122Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/database/migrations.ts")}
+2025-08-26T15:41:54.732135Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T15:42:02.230715Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/database/migrations.ts")}
+2025-08-26T15:42:02.230765Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T15:42:08.930522Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/database/migrations.ts")}
+2025-08-26T15:42:08.930538Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T15:42:15.229757Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/database/migrations.ts")}
+2025-08-26T15:42:15.229765Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T15:42:21.229996Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/database/migrations.ts")}
+2025-08-26T15:42:21.230072Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T15:42:27.135194Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/database/migrations.ts")}
+2025-08-26T15:42:27.135221Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T15:42:33.330632Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/database/repositories/base.ts")}
+2025-08-26T15:42:33.330651Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T15:42:39.831159Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/database/repositories/base.ts")}
+2025-08-26T15:42:39.831194Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T15:42:45.830733Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/database/repositories/base.ts")}
+2025-08-26T15:42:45.830759Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T15:42:52.541451Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/database/repositories/base.ts")}
+2025-08-26T15:42:52.541467Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T15:42:59.130601Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/database/schema.test.ts")}
+2025-08-26T15:42:59.130632Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T15:43:14.131370Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/database/schema.test.ts")}
+2025-08-26T15:43:14.131393Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T15:43:33.835409Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/database/integration.test.ts")}
+2025-08-26T15:43:33.836877Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T15:43:55.074261Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/database/integration.test.ts")}
+2025-08-26T15:43:55.075553Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T15:45:18.238464Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/database/repositories/spec.ts")}
+2025-08-26T15:45:18.239471Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T15:45:58.934699Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/database/repositories/task.ts")}
+2025-08-26T15:45:58.935567Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T15:46:22.834917Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/database/repositories/hook.ts")}
+2025-08-26T15:46:22.834955Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T15:47:26.040141Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/database/README.md")}
+2025-08-26T15:47:26.040977Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T15:47:58.233328Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/database/README.md")}
+2025-08-26T15:47:58.233384Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T15:48:05.136877Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".kiro/specs/agentic-ide-forge/tasks.md")}
+2025-08-26T15:48:05.136906Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-08-26T15:48:27.833049Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".kiro/specs/agentic-ide-forge/tasks.md")}
+2025-08-26T15:48:27.833078Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-08-26T15:48:40.236109Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".kiro/specs/agentic-ide-forge/tasks.md")}
+2025-08-26T15:48:40.236194Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-08-26T15:48:48.334125Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".kiro/specs/agentic-ide-forge/tasks.md")}
+2025-08-26T15:48:48.334155Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-08-26T15:48:52.734507Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".kiro/specs/agentic-ide-forge/tasks.md")}
+2025-08-26T15:48:52.734537Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-08-26T15:49:26.536070Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/models/src/types/index.ts")}
+2025-08-26T15:49:26.537538Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/models"), path: AnchoredSystemPathBuf("packages/models") }}))
+2025-08-26T15:49:33.634694Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/models/src/providers/index.ts")}
+2025-08-26T15:49:33.634716Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/models"), path: AnchoredSystemPathBuf("packages/models") }}))
+2025-08-26T15:49:38.777232Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/models/src/providers/anthropic.ts")}
+2025-08-26T15:49:38.777257Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/models"), path: AnchoredSystemPathBuf("packages/models") }}))
+2025-08-26T15:49:39.933576Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/models/src/providers/anthropic.ts")}
+2025-08-26T15:49:39.933599Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/models"), path: AnchoredSystemPathBuf("packages/models") }}))
+2025-08-26T15:49:39.935291Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-08-26T15:50:05.936494Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/models/src/providers/anthropic.ts")}
+2025-08-26T15:50:05.937193Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/models"), path: AnchoredSystemPathBuf("packages/models") }}))
+2025-08-26T15:50:10.734299Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/models/src/providers/anthropic.test.ts")}
+2025-08-26T15:50:10.734309Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/models"), path: AnchoredSystemPathBuf("packages/models") }}))
+2025-08-26T15:50:43.033602Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/models/src/providers/anthropic.test.ts")}
+2025-08-26T15:50:43.033622Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/models"), path: AnchoredSystemPathBuf("packages/models") }}))
+2025-08-26T15:51:01.837386Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/models/node_modules")}
+2025-08-26T15:51:01.838137Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/models"), path: AnchoredSystemPathBuf("packages/models") }}))
+2025-08-26T15:51:01.838174Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-08-26T15:51:17.936612Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/models/src/providers/anthropic.ts")}
+2025-08-26T15:51:17.937039Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/models"), path: AnchoredSystemPathBuf("packages/models") }}))
+2025-08-26T15:51:26.335544Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/models/src/providers/anthropic.test.ts")}
+2025-08-26T15:51:26.335565Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/models"), path: AnchoredSystemPathBuf("packages/models") }}))
+2025-08-26T15:51:35.334253Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/models/src/providers/anthropic.test.ts")}
+2025-08-26T15:51:35.334286Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/models"), path: AnchoredSystemPathBuf("packages/models") }}))
+2025-08-26T15:51:44.454777Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/models/src/providers/anthropic.test.ts")}
+2025-08-26T15:51:44.454794Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/models"), path: AnchoredSystemPathBuf("packages/models") }}))
+2025-08-26T15:51:51.834370Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/models/src/providers/anthropic.test.ts")}
+2025-08-26T15:51:51.835590Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/models"), path: AnchoredSystemPathBuf("packages/models") }}))
+2025-08-26T15:52:12.186484Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".kiro/specs/agentic-ide-forge/tasks.md")}
+2025-08-26T15:52:12.188003Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-08-26T15:52:17.934660Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".kiro/specs/agentic-ide-forge/tasks.md")}
+2025-08-26T15:52:17.934674Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-08-26T15:52:23.035063Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/models/src/providers/openai.ts")}
+2025-08-26T15:52:23.035222Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/models"), path: AnchoredSystemPathBuf("packages/models") }}))
+2025-08-26T15:52:49.067414Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/models/src/providers/openai.ts")}
+2025-08-26T15:52:49.067491Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/models"), path: AnchoredSystemPathBuf("packages/models") }}))
+2025-08-26T15:52:54.134778Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/models/src/providers/openai.test.ts")}
+2025-08-26T15:52:54.134788Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/models"), path: AnchoredSystemPathBuf("packages/models") }}))
+2025-08-26T15:53:31.235396Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/models/src/providers/openai.test.ts")}
+2025-08-26T15:53:31.235417Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/models"), path: AnchoredSystemPathBuf("packages/models") }}))
+2025-08-26T15:55:01.845568Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/models/src/types/index.ts")}
+2025-08-26T15:55:01.846347Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/models"), path: AnchoredSystemPathBuf("packages/models") }}))
+2025-08-26T15:55:30.735411Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/models/src/providers/anthropic.ts")}
+2025-08-26T15:55:30.735470Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/models"), path: AnchoredSystemPathBuf("packages/models") }}))
+2025-08-26T15:56:01.337736Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".kiro/specs/agentic-ide-forge/tasks.md")}
+2025-08-26T15:56:01.337909Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-08-26T15:56:06.936887Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".kiro/specs/agentic-ide-forge/tasks.md")}
+2025-08-26T15:56:06.936901Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-08-26T15:56:12.636339Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/models/src/providers/google.ts")}
+2025-08-26T15:56:12.636350Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/models"), path: AnchoredSystemPathBuf("packages/models") }}))
+2025-08-26T15:56:43.237176Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/models/src/providers/google.ts")}
+2025-08-26T15:56:43.237215Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/models"), path: AnchoredSystemPathBuf("packages/models") }}))
+2025-08-26T15:56:48.636855Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/models/src/providers/google.test.ts")}
+2025-08-26T15:56:48.636868Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/models"), path: AnchoredSystemPathBuf("packages/models") }}))
+2025-08-26T15:57:23.037550Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/models/src/providers/google.test.ts")}
+2025-08-26T15:57:23.037655Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/models"), path: AnchoredSystemPathBuf("packages/models") }}))
+2025-08-26T15:57:55.436107Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/models/src/providers/google.ts")}
+2025-08-26T15:57:55.436147Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/models"), path: AnchoredSystemPathBuf("packages/models") }}))
+2025-08-26T15:58:35.042782Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/models/src/providers/google.test.ts")}
+2025-08-26T15:58:35.043714Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/models"), path: AnchoredSystemPathBuf("packages/models") }}))
+2025-08-26T15:59:31.741057Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/models/src/providers/google.ts")}
+2025-08-26T15:59:31.742426Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/models"), path: AnchoredSystemPathBuf("packages/models") }}))
+2025-08-26T15:59:56.938099Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".kiro/specs/agentic-ide-forge/tasks.md")}
+2025-08-26T15:59:56.938136Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-08-26T16:00:05.338800Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".kiro/specs/agentic-ide-forge/tasks.md")}
+2025-08-26T16:00:05.338881Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-08-26T16:00:11.637927Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/models/src/providers/ollama.ts")}
+2025-08-26T16:00:11.637938Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/models"), path: AnchoredSystemPathBuf("packages/models") }}))
+2025-08-26T16:00:42.470253Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/models/src/providers/ollama.ts")}
+2025-08-26T16:00:42.472570Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/models"), path: AnchoredSystemPathBuf("packages/models") }}))
+2025-08-26T16:00:48.038406Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/models/src/providers/ollama.test.ts")}
+2025-08-26T16:00:48.038416Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/models"), path: AnchoredSystemPathBuf("packages/models") }}))
+2025-08-26T16:01:25.141514Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/models/src/providers/ollama.test.ts")}
+2025-08-26T16:01:25.141535Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/models"), path: AnchoredSystemPathBuf("packages/models") }}))
+2025-08-26T16:01:51.344547Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/models/src/providers/ollama.ts")}
+2025-08-26T16:01:51.344580Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/models"), path: AnchoredSystemPathBuf("packages/models") }}))
+2025-08-26T16:02:00.285182Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/models/src/providers/ollama.ts")}
+2025-08-26T16:02:00.285264Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/models"), path: AnchoredSystemPathBuf("packages/models") }}))
+2025-08-26T16:02:10.137902Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/models/src/providers/ollama.test.ts")}
+2025-08-26T16:02:10.137949Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/models"), path: AnchoredSystemPathBuf("packages/models") }}))
+2025-08-26T16:02:10.243422Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/models/src/providers/ollama.test.ts")}
+2025-08-26T16:02:10.243434Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/models"), path: AnchoredSystemPathBuf("packages/models") }}))
+2025-08-26T16:02:10.243465Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-08-26T16:02:17.037755Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/models/src/providers/ollama.test.ts")}
+2025-08-26T16:02:17.037765Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/models"), path: AnchoredSystemPathBuf("packages/models") }}))
+2025-08-26T16:02:23.560734Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/models/src/providers/ollama.test.ts")}
+2025-08-26T16:02:23.560987Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/models"), path: AnchoredSystemPathBuf("packages/models") }}))
+2025-08-26T16:02:42.838917Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/models/src/providers/ollama.test.ts")}
+2025-08-26T16:02:42.838938Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/models"), path: AnchoredSystemPathBuf("packages/models") }}))
+2025-08-26T16:02:57.438524Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".kiro/specs/agentic-ide-forge/tasks.md")}
+2025-08-26T16:02:57.438592Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-08-26T16:03:02.743735Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".kiro/specs/agentic-ide-forge/tasks.md")}
+2025-08-26T16:03:02.743751Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-08-26T16:05:42.344909Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/models/src/providers/anthropic.ts")}
+2025-08-26T16:05:42.345976Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/models"), path: AnchoredSystemPathBuf("packages/models") }}))
+2025-08-26T16:05:50.837849Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/models/src/providers/anthropic.ts")}
+2025-08-26T16:05:50.837857Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/models"), path: AnchoredSystemPathBuf("packages/models") }}))
+2025-08-26T16:05:56.539098Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/models/src/providers/anthropic.ts")}
+2025-08-26T16:05:56.539128Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/models"), path: AnchoredSystemPathBuf("packages/models") }}))
+2025-08-26T16:06:05.939496Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/models/src/providers/anthropic.ts")}
+2025-08-26T16:06:05.939505Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/models"), path: AnchoredSystemPathBuf("packages/models") }}))
+2025-08-26T16:06:11.542603Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/models/src/providers/anthropic.ts")}
+2025-08-26T16:06:11.542620Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/models"), path: AnchoredSystemPathBuf("packages/models") }}))
+2025-08-26T16:06:17.439161Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/models/src/providers/anthropic.ts")}
+2025-08-26T16:06:17.439173Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/models"), path: AnchoredSystemPathBuf("packages/models") }}))
+2025-08-26T16:06:26.538789Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/models/src/providers/anthropic.ts")}
+2025-08-26T16:06:26.538812Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/models"), path: AnchoredSystemPathBuf("packages/models") }}))
+2025-08-26T16:06:34.239805Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/models/src/providers/anthropic.ts")}
+2025-08-26T16:06:34.239814Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/models"), path: AnchoredSystemPathBuf("packages/models") }}))
+2025-08-26T16:06:44.040025Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/models/src/providers/anthropic.ts")}
+2025-08-26T16:06:44.040050Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/models"), path: AnchoredSystemPathBuf("packages/models") }}))
+2025-08-26T16:06:52.143223Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/models/src/providers/openai.ts")}
+2025-08-26T16:06:52.143252Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/models"), path: AnchoredSystemPathBuf("packages/models") }}))
+2025-08-26T16:07:00.076282Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/models/src/providers/openai.ts")}
+2025-08-26T16:07:00.076315Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/models"), path: AnchoredSystemPathBuf("packages/models") }}))
+2025-08-26T16:07:07.140398Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/models/src/providers/openai.ts")}
+2025-08-26T16:07:07.140568Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/models"), path: AnchoredSystemPathBuf("packages/models") }}))
+2025-08-26T16:07:14.538828Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/models/src/providers/openai.ts")}
+2025-08-26T16:07:14.538841Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/models"), path: AnchoredSystemPathBuf("packages/models") }}))
+2025-08-26T16:07:14.642085Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/models/src/providers/openai.ts")}
+2025-08-26T16:07:14.642163Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/models"), path: AnchoredSystemPathBuf("packages/models") }}))
+2025-08-26T16:07:14.642264Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-08-26T16:07:22.340132Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/models/src/providers/google.ts")}
+2025-08-26T16:07:22.340148Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/models"), path: AnchoredSystemPathBuf("packages/models") }}))
+2025-08-26T16:07:28.640058Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/models/src/providers/google.ts")}
+2025-08-26T16:07:28.640090Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/models"), path: AnchoredSystemPathBuf("packages/models") }}))
+2025-08-26T16:07:36.739818Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/models/src/providers/google.ts")}
+2025-08-26T16:07:36.739838Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/models"), path: AnchoredSystemPathBuf("packages/models") }}))
+2025-08-26T16:07:47.538984Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/models/src/providers/google.ts")}
+2025-08-26T16:07:47.539005Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/models"), path: AnchoredSystemPathBuf("packages/models") }}))
+2025-08-26T16:07:54.045449Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/models/src/providers/google.ts")}
+2025-08-26T16:07:54.045458Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/models"), path: AnchoredSystemPathBuf("packages/models") }}))
+2025-08-26T16:08:01.139968Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/models/src/providers/google.ts")}
+2025-08-26T16:08:01.140101Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/models"), path: AnchoredSystemPathBuf("packages/models") }}))
+2025-08-26T16:08:01.239812Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/models/src/providers/google.ts")}
+2025-08-26T16:08:01.239825Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/models"), path: AnchoredSystemPathBuf("packages/models") }}))
+2025-08-26T16:08:01.239840Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-08-26T16:08:15.152407Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/models/src/providers/google.ts")}
+2025-08-26T16:08:15.152436Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/models"), path: AnchoredSystemPathBuf("packages/models") }}))
+2025-08-26T16:08:23.739653Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/models/src/providers/google.ts")}
+2025-08-26T16:08:23.739665Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/models"), path: AnchoredSystemPathBuf("packages/models") }}))
+2025-08-26T16:08:30.339304Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/models/src/providers/ollama.ts")}
+2025-08-26T16:08:30.339313Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/models"), path: AnchoredSystemPathBuf("packages/models") }}))
+2025-08-26T16:08:38.339583Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/models/src/providers/ollama.ts")}
+2025-08-26T16:08:38.339605Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/models"), path: AnchoredSystemPathBuf("packages/models") }}))
+2025-08-26T16:08:44.041737Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/models/src/providers/ollama.ts")}
+2025-08-26T16:08:44.041757Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/models"), path: AnchoredSystemPathBuf("packages/models") }}))
+2025-08-26T16:08:44.041783Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-08-26T16:08:53.040131Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/models/src/providers/ollama.ts")}
+2025-08-26T16:08:53.040148Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/models"), path: AnchoredSystemPathBuf("packages/models") }}))
+2025-08-26T16:09:09.240677Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/models/src/providers/google.ts")}
+2025-08-26T16:09:09.240701Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/models"), path: AnchoredSystemPathBuf("packages/models") }}))
+2025-08-26T16:09:16.339560Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/models/src/providers/google.ts")}
+2025-08-26T16:09:16.339571Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/models"), path: AnchoredSystemPathBuf("packages/models") }}))
+2025-08-26T16:09:37.439355Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/models/src/providers/google.test.ts")}
+2025-08-26T16:09:37.439435Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/models"), path: AnchoredSystemPathBuf("packages/models") }}))
+2025-08-26T16:09:45.939793Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/models/src/providers/google.test.ts")}
+2025-08-26T16:09:45.939871Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/models"), path: AnchoredSystemPathBuf("packages/models") }}))
+2025-08-26T16:10:31.649616Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/models/src/providers/anthropic.ts")}
+2025-08-26T16:10:31.660940Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/models"), path: AnchoredSystemPathBuf("packages/models") }}))
+2025-08-26T16:10:39.356072Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/models/src/providers/anthropic.ts")}
+2025-08-26T16:10:39.356132Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/models"), path: AnchoredSystemPathBuf("packages/models") }}))
+2025-08-26T16:10:42.040451Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".kiro/specs/agentic-ide-forge/tasks.md")}
+2025-08-26T16:10:42.040466Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-08-26T16:11:44.940076Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/models/src/providers/anthropic.ts")}
+2025-08-26T16:11:44.940097Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/models"), path: AnchoredSystemPathBuf("packages/models") }}))
+2025-08-26T16:11:53.743424Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/models/src/providers/anthropic.ts")}
+2025-08-26T16:11:53.743451Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/models"), path: AnchoredSystemPathBuf("packages/models") }}))
+2025-08-26T16:11:58.441143Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/models/src/providers/anthropic.ts")}
+2025-08-26T16:11:58.441152Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/models"), path: AnchoredSystemPathBuf("packages/models") }}))
+2025-08-26T16:12:04.180314Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/models/src/providers/anthropic.ts")}
+2025-08-26T16:12:04.180391Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/models"), path: AnchoredSystemPathBuf("packages/models") }}))
+2025-08-26T16:12:09.440407Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/models/src/providers/anthropic.ts")}
+2025-08-26T16:12:09.440435Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/models"), path: AnchoredSystemPathBuf("packages/models") }}))
+2025-08-26T16:12:17.140748Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/models/src/providers/anthropic.ts")}
+2025-08-26T16:12:17.140833Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/models"), path: AnchoredSystemPathBuf("packages/models") }}))
+2025-08-26T16:12:31.840385Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/models/src/providers/google.ts")}
+2025-08-26T16:12:31.840413Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/models"), path: AnchoredSystemPathBuf("packages/models") }}))
+2025-08-26T16:12:45.841270Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/models/src/providers/google.ts")}
+2025-08-26T16:12:45.841313Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/models"), path: AnchoredSystemPathBuf("packages/models") }}))
+2025-08-26T16:12:56.541078Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/models/src/providers/google.ts")}
+2025-08-26T16:12:56.541124Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/models"), path: AnchoredSystemPathBuf("packages/models") }}))
+2025-08-26T16:13:01.742461Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/models/src/providers/google.ts")}
+2025-08-26T16:13:01.742481Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/models"), path: AnchoredSystemPathBuf("packages/models") }}))
+2025-08-26T16:13:42.946136Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/models/src/providers/google.ts")}
+2025-08-26T16:13:42.946986Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/models"), path: AnchoredSystemPathBuf("packages/models") }}))
+2025-08-26T16:13:53.252120Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/models/src/providers/google.ts")}
+2025-08-26T16:13:53.253218Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/models"), path: AnchoredSystemPathBuf("packages/models") }}))
+2025-08-26T16:13:53.340806Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/models/src/providers/google.ts")}
+2025-08-26T16:13:53.340817Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/models"), path: AnchoredSystemPathBuf("packages/models") }}))
+2025-08-26T16:13:53.340842Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-08-26T16:14:03.141258Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/models/src/providers/google.ts")}
+2025-08-26T16:14:03.141280Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/models"), path: AnchoredSystemPathBuf("packages/models") }}))
+2025-08-26T16:14:14.045150Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/models/src/providers/ollama.ts")}
+2025-08-26T16:14:14.045869Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/models"), path: AnchoredSystemPathBuf("packages/models") }}))
+2025-08-26T16:14:24.043664Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/models/src/providers/ollama.ts")}
+2025-08-26T16:14:24.043848Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/models"), path: AnchoredSystemPathBuf("packages/models") }}))
+2025-08-26T16:14:34.043049Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/models/src/providers/ollama.ts")}
+2025-08-26T16:14:34.043122Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/models"), path: AnchoredSystemPathBuf("packages/models") }}))
+2025-08-26T16:14:44.844622Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/models/src/providers/ollama.ts")}
+2025-08-26T16:14:44.844656Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/models"), path: AnchoredSystemPathBuf("packages/models") }}))
+2025-08-26T16:14:55.341852Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/models/src/providers/ollama.ts")}
+2025-08-26T16:14:55.341878Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/models"), path: AnchoredSystemPathBuf("packages/models") }}))
+2025-08-26T16:15:05.341908Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/models/src/providers/ollama.ts")}
+2025-08-26T16:15:05.341954Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/models"), path: AnchoredSystemPathBuf("packages/models") }}))
+2025-08-26T16:15:15.341575Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/models/src/providers/ollama.ts")}
+2025-08-26T16:15:15.341608Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/models"), path: AnchoredSystemPathBuf("packages/models") }}))
+2025-08-26T16:15:30.845589Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/models/src/providers/ollama.ts")}
+2025-08-26T16:15:30.845614Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/models"), path: AnchoredSystemPathBuf("packages/models") }}))
+2025-08-26T16:15:36.444086Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/models/src/providers/ollama.ts")}
+2025-08-26T16:15:36.444436Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/models"), path: AnchoredSystemPathBuf("packages/models") }}))
+2025-08-26T16:15:47.142904Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/models/src/providers/openai.ts")}
+2025-08-26T16:15:47.142922Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/models"), path: AnchoredSystemPathBuf("packages/models") }}))
+2025-08-26T16:15:57.242313Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/models/src/providers/openai.ts")}
+2025-08-26T16:15:57.242341Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/models"), path: AnchoredSystemPathBuf("packages/models") }}))
+2025-08-26T16:16:28.051939Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/models/src/providers/anthropic.ts")}
+2025-08-26T16:16:28.052749Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/models"), path: AnchoredSystemPathBuf("packages/models") }}))
+2025-08-26T16:16:32.942600Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/models/src/providers/anthropic.ts")}
+2025-08-26T16:16:32.942627Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/models"), path: AnchoredSystemPathBuf("packages/models") }}))
+2025-08-26T16:16:37.864558Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/models/src/providers/anthropic.ts")}
+2025-08-26T16:16:37.864582Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/models"), path: AnchoredSystemPathBuf("packages/models") }}))
+2025-08-26T16:16:43.554042Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/models/src/providers/anthropic.ts")}
+2025-08-26T16:16:43.554097Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/models"), path: AnchoredSystemPathBuf("packages/models") }}))
+2025-08-26T16:16:48.846123Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/models/src/providers/anthropic.ts")}
+2025-08-26T16:16:48.846151Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/models"), path: AnchoredSystemPathBuf("packages/models") }}))
+2025-08-26T16:16:55.469604Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/models/src/providers/google.ts")}
+2025-08-26T16:16:55.473448Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/models"), path: AnchoredSystemPathBuf("packages/models") }}))
+2025-08-26T16:17:02.242871Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/models/src/providers/google.ts")}
+2025-08-26T16:17:02.242893Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/models"), path: AnchoredSystemPathBuf("packages/models") }}))
+2025-08-26T16:17:07.742882Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/models/src/providers/google.ts")}
+2025-08-26T16:17:07.742892Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/models"), path: AnchoredSystemPathBuf("packages/models") }}))
+2025-08-26T16:17:14.042963Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/models/src/providers/google.ts")}
+2025-08-26T16:17:14.042986Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/models"), path: AnchoredSystemPathBuf("packages/models") }}))
+2025-08-26T16:17:20.243911Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/models/src/providers/ollama.ts")}
+2025-08-26T16:17:20.243938Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/models"), path: AnchoredSystemPathBuf("packages/models") }}))
+2025-08-26T16:17:26.042059Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/models/src/providers/ollama.ts")}
+2025-08-26T16:17:26.042069Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/models"), path: AnchoredSystemPathBuf("packages/models") }}))
+2025-08-26T16:17:32.563937Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/models/src/providers/ollama.ts")}
+2025-08-26T16:17:32.563949Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/models"), path: AnchoredSystemPathBuf("packages/models") }}))
+2025-08-26T16:17:38.442774Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/models/src/providers/ollama.ts")}
+2025-08-26T16:17:38.442789Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/models"), path: AnchoredSystemPathBuf("packages/models") }}))
+2025-08-26T16:17:43.542543Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/models/src/providers/ollama.ts")}
+2025-08-26T16:17:43.542553Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/models"), path: AnchoredSystemPathBuf("packages/models") }}))
+2025-08-26T16:18:01.942889Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/models/src/providers/google.ts")}
+2025-08-26T16:18:01.942935Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/models"), path: AnchoredSystemPathBuf("packages/models") }}))
+2025-08-26T16:19:05.249784Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".kiro/specs/agentic-ide-forge/tasks.md")}
+2025-08-26T16:19:05.293501Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-08-26T16:19:05.344842Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".kiro/specs/agentic-ide-forge/tasks.md")}
+2025-08-26T16:19:05.344852Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-08-26T16:20:38.644406Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".kiro/specs/agentic-ide-forge/tasks.md")}
+2025-08-26T16:20:38.644652Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-08-26T16:20:54.144127Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".kiro/specs/agentic-ide-forge/tasks.md")}
+2025-08-26T16:20:54.144151Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-08-26T16:21:08.443960Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".kiro/specs/agentic-ide-forge/tasks.md")}
+2025-08-26T16:21:08.444156Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-08-26T16:21:08.543132Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".kiro/specs/agentic-ide-forge/tasks.md")}
+2025-08-26T16:21:08.543169Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-08-26T16:21:14.947778Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".kiro/specs/agentic-ide-forge/tasks.md")}
+2025-08-26T16:21:14.947812Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-08-26T16:21:35.443261Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/router"), AnchoredSystemPathBuf("packages/core/src/router/index.ts")}
+2025-08-26T16:21:35.443290Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T16:21:36.444247Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/router/index.ts")}
+2025-08-26T16:21:36.444256Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T16:21:41.544013Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/router/types.ts")}
+2025-08-26T16:21:41.544048Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T16:21:52.044533Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/router/types.ts")}
+2025-08-26T16:21:52.044542Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T16:21:57.143682Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/router/circuit-breaker.ts")}
+2025-08-26T16:21:57.143696Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T16:22:15.758593Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/router/circuit-breaker.ts")}
+2025-08-26T16:22:15.758612Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T16:22:20.844053Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/router/cost-tracker.ts")}
+2025-08-26T16:22:20.844064Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T16:22:53.844406Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/router/cost-tracker.ts")}
+2025-08-26T16:22:53.844428Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T16:22:58.944036Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/router/policy-engine.ts")}
+2025-08-26T16:22:58.944047Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T16:23:42.444630Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/router/policy-engine.ts")}
+2025-08-26T16:23:42.444665Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T16:23:48.144881Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/router/model-router.ts")}
+2025-08-26T16:23:48.144899Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T16:24:39.544171Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/router/model-router.ts")}
+2025-08-26T16:24:39.544230Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T16:24:58.344593Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/index.ts")}
+2025-08-26T16:24:58.344935Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T16:25:05.245443Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/router/types.ts")}
+2025-08-26T16:25:05.245478Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T16:25:11.744534Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/router/circuit-breaker.ts")}
+2025-08-26T16:25:11.744556Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T16:25:19.049453Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/router/cost-tracker.ts")}
+2025-08-26T16:25:19.049492Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T16:25:25.646084Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/router/policy-engine.ts")}
+2025-08-26T16:25:25.646137Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T16:25:31.145461Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/router/model-router.test.ts")}
+2025-08-26T16:25:31.145475Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T16:26:08.645913Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/router/model-router.test.ts")}
+2025-08-26T16:26:08.645940Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T16:26:14.244875Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/router/policy-engine.test.ts")}
+2025-08-26T16:26:14.244884Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T16:26:51.645685Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/router/policy-engine.test.ts")}
+2025-08-26T16:26:51.645704Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T16:26:56.950636Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/router/circuit-breaker.test.ts")}
+2025-08-26T16:26:56.950653Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T16:27:35.245846Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/router/circuit-breaker.test.ts")}
+2025-08-26T16:27:35.245868Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T16:27:43.846367Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/router/cost-tracker.test.ts")}
+2025-08-26T16:27:43.846428Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T16:28:25.246203Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/router/cost-tracker.test.ts")}
+2025-08-26T16:28:25.246218Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T16:29:13.351755Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/router/policy-engine.test.ts")}
+2025-08-26T16:29:13.351828Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T16:29:22.147182Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/router/cost-tracker.test.ts")}
+2025-08-26T16:29:22.147194Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T16:29:32.646551Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/router/circuit-breaker.test.ts")}
+2025-08-26T16:29:32.646583Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T16:29:42.457206Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/router/circuit-breaker.test.ts")}
+2025-08-26T16:29:42.457231Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T16:29:55.146318Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/router/model-router.test.ts")}
+2025-08-26T16:29:55.146340Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T16:30:06.046264Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/router/model-router.test.ts")}
+2025-08-26T16:30:06.046275Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T16:30:15.946437Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/router/model-router.test.ts")}
+2025-08-26T16:30:15.946447Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T16:30:41.447301Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/router/example.ts")}
+2025-08-26T16:30:41.447425Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T16:31:24.746588Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/router/example.ts")}
+2025-08-26T16:31:24.746633Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T16:31:31.346881Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".kiro/specs/agentic-ide-forge/tasks.md")}
+2025-08-26T16:31:31.346899Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-08-26T16:31:56.447737Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".kiro/specs/agentic-ide-forge/tasks.md")}
+2025-08-26T16:31:56.447791Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-08-26T16:32:03.750993Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".kiro/specs/agentic-ide-forge/tasks.md")}
+2025-08-26T16:32:03.751016Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-08-26T16:32:10.846331Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".kiro/specs/agentic-ide-forge/tasks.md")}
+2025-08-26T16:32:10.846370Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-08-26T16:32:28.554035Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/package.json")}
+2025-08-26T16:32:28.554061Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T16:32:32.947324Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/index.ts"), AnchoredSystemPathBuf("packages/core/src/context")}
+2025-08-26T16:32:32.947343Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T16:32:33.853438Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/index.ts")}
+2025-08-26T16:32:33.853456Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T16:32:38.647510Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/types.ts")}
+2025-08-26T16:32:38.647533Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T16:32:46.453372Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/types.ts")}
+2025-08-26T16:32:46.453392Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T16:32:51.347237Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/language-detector.ts")}
+2025-08-26T16:32:51.347253Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T16:33:15.147805Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/language-detector.ts")}
+2025-08-26T16:33:15.147830Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T16:33:20.747876Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/crawler.ts")}
+2025-08-26T16:33:20.747906Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T16:33:48.547942Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/crawler.ts")}
+2025-08-26T16:33:48.547988Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T16:33:53.347278Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/watcher.ts")}
+2025-08-26T16:33:53.347306Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T16:34:18.060842Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/watcher.ts")}
+2025-08-26T16:34:18.060863Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T16:34:23.847714Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/crawler.test.ts")}
+2025-08-26T16:34:23.847726Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T16:34:59.782703Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/crawler.test.ts")}
+2025-08-26T16:34:59.782721Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T16:35:04.748180Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/watcher.test.ts")}
+2025-08-26T16:35:04.748201Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T16:35:36.451933Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/watcher.test.ts")}
+2025-08-26T16:35:36.452502Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T16:35:41.349825Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/language-detector.test.ts")}
+2025-08-26T16:35:41.349999Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T16:36:13.848508Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/language-detector.test.ts")}
+2025-08-26T16:36:13.848524Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T16:36:20.848778Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/index.ts")}
+2025-08-26T16:36:20.848796Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T16:36:25.348948Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/integration.test.ts")}
+2025-08-26T16:36:25.348967Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T16:37:04.548527Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/integration.test.ts")}
+2025-08-26T16:37:04.548585Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T16:37:12.648951Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("package-lock.json")}
+2025-08-26T16:37:12.648972Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-08-26T16:37:12.948933Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".husky/_/.gitignore"), AnchoredSystemPathBuf(".husky/_/husky.sh")}
+2025-08-26T16:37:12.948943Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-08-26T16:37:42.849282Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/types.ts")}
+2025-08-26T16:37:42.849304Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T16:37:51.048568Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/types.ts")}
+2025-08-26T16:37:51.048603Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T16:38:02.347512Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/watcher.ts")}
+2025-08-26T16:38:02.347552Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T16:38:02.352011Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-08-26T16:38:09.849090Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/integration.test.ts")}
+2025-08-26T16:38:09.849107Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T16:38:20.247830Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/language-detector.ts")}
+2025-08-26T16:38:20.247865Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T16:38:27.898378Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/watcher.test.ts")}
+2025-08-26T16:38:27.898390Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T16:38:34.048800Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/crawler.test.ts")}
+2025-08-26T16:38:34.048813Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T16:38:41.047978Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/watcher.test.ts")}
+2025-08-26T16:38:41.048006Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T16:39:03.648148Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/simple-integration.test.ts")}
+2025-08-26T16:39:03.648168Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T16:39:20.784847Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/simple-integration.test.ts")}
+2025-08-26T16:39:20.786013Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T16:39:46.850480Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/simple-integration.test.ts")}
+2025-08-26T16:39:46.850790Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T16:40:19.848756Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/crawler.ts")}
+2025-08-26T16:40:19.848773Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T16:40:35.275850Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/simple-integration.test.ts")}
+2025-08-26T16:40:35.275882Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T16:40:53.849428Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/crawler.ts")}
+2025-08-26T16:40:53.849449Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T16:41:00.549475Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/crawler.ts")}
+2025-08-26T16:41:00.549488Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T16:41:05.962961Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/watcher.ts")}
+2025-08-26T16:41:05.962971Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T16:41:12.049957Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/watcher.ts")}
+2025-08-26T16:41:12.050017Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T16:41:19.549517Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/watcher.ts")}
+2025-08-26T16:41:19.549532Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T16:41:46.250139Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/crawler.ts")}
+2025-08-26T16:41:46.250166Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T16:41:54.250390Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/crawler.ts")}
+2025-08-26T16:41:54.250410Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T16:42:00.050306Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/crawler.ts")}
+2025-08-26T16:42:00.050315Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T16:42:06.149809Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/crawler.ts")}
+2025-08-26T16:42:06.149819Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T16:42:12.149970Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/watcher.ts")}
+2025-08-26T16:42:12.149980Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T16:45:40.852018Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".kiro/specs/agentic-ide-forge/tasks.md")}
+2025-08-26T16:45:40.852161Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-08-26T16:46:03.152459Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".kiro/specs/agentic-ide-forge/tasks.md")}
+2025-08-26T16:46:03.152570Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-08-26T16:46:54.572081Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".kiro/specs/agentic-ide-forge/tasks.md")}
+2025-08-26T16:46:54.572831Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-08-26T16:46:54.652774Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".kiro/specs/agentic-ide-forge/tasks.md")}
+2025-08-26T16:46:54.652843Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-08-26T16:47:01.250962Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".kiro/specs/agentic-ide-forge/tasks.md")}
+2025-08-26T16:47:01.251034Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-08-26T16:47:22.852616Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/package.json")}
+2025-08-26T16:47:22.853093Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T16:47:27.751960Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/package.json")}
+2025-08-26T16:47:27.751969Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T16:47:44.950885Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/types.ts")}
+2025-08-26T16:47:44.950916Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T16:47:49.951723Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/ast-parser.ts")}
+2025-08-26T16:47:49.951748Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T16:48:44.853313Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/ast-parser.ts")}
+2025-08-26T16:48:44.853353Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T16:48:58.056195Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/symbol-indexer.ts")}
+2025-08-26T16:48:58.056297Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T16:49:24.956735Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/symbol-indexer.ts")}
+2025-08-26T16:49:24.956761Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T16:49:29.952511Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/incremental-parser.ts")}
+2025-08-26T16:49:29.952530Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T16:49:49.651724Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/incremental-parser.ts")}
+2025-08-26T16:49:49.651748Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T16:49:54.552977Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/ast-parser.test.ts")}
+2025-08-26T16:49:54.552989Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T16:50:29.151976Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/ast-parser.test.ts")}
+2025-08-26T16:50:29.152044Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T16:50:33.952112Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/symbol-indexer.test.ts")}
+2025-08-26T16:50:33.952133Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T16:51:08.251825Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/symbol-indexer.test.ts")}
+2025-08-26T16:51:08.251871Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T16:51:13.251792Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/incremental-parser.test.ts")}
+2025-08-26T16:51:13.251801Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T16:51:46.860432Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/incremental-parser.test.ts")}
+2025-08-26T16:51:46.860456Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T16:51:53.851943Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/index.ts")}
+2025-08-26T16:51:53.852012Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T16:52:14.952601Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/package.json")}
+2025-08-26T16:52:14.952626Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T16:52:31.051489Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/package.json")}
+2025-08-26T16:52:31.051509Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T16:52:55.453567Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/package.json")}
+2025-08-26T16:52:55.454329Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T16:53:02.652525Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/ast-parser.ts")}
+2025-08-26T16:53:02.652535Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T16:53:12.553450Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/ast-parser.ts")}
+2025-08-26T16:53:12.553510Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T16:53:29.351284Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/ast-parser.ts")}
+2025-08-26T16:53:29.351310Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T16:53:47.765612Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/ast-parser.ts")}
+2025-08-26T16:53:47.765637Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T16:53:58.353388Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/ast-parser.ts")}
+2025-08-26T16:53:58.353407Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T16:54:10.053497Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/ast-parser.ts")}
+2025-08-26T16:54:10.053508Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T16:54:20.353940Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/ast-parser.ts")}
+2025-08-26T16:54:20.353950Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T16:54:32.754358Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/ast-parser.ts")}
+2025-08-26T16:54:32.754374Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T16:55:12.480469Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/ast-parser.ts")}
+2025-08-26T16:55:12.480490Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T16:55:18.352168Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/ast-parser.ts")}
+2025-08-26T16:55:18.352184Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T16:56:01.677939Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/package.json")}
+2025-08-26T16:56:01.678064Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T16:56:11.253685Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("package-lock.json")}
+2025-08-26T16:56:11.253702Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-08-26T16:56:11.953906Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".husky/_/.gitignore"), AnchoredSystemPathBuf(".husky/_/husky.sh")}
+2025-08-26T16:56:11.953926Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-08-26T16:57:02.156767Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/symbol-indexer.ts")}
+2025-08-26T16:57:02.156813Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T16:57:36.052763Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/ast-parser.ts")}
+2025-08-26T16:57:36.052801Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T16:58:32.258220Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/incremental-parser.ts")}
+2025-08-26T16:58:32.259214Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T16:58:46.657577Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/incremental-parser.ts")}
+2025-08-26T16:58:46.657658Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T16:58:53.854417Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/incremental-parser.ts")}
+2025-08-26T16:58:53.854454Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T16:59:28.154191Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/incremental-parser.test.ts")}
+2025-08-26T16:59:28.154232Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T16:59:40.554811Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/incremental-parser.test.ts")}
+2025-08-26T16:59:40.554825Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T17:00:55.354557Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/ast-parser.ts")}
+2025-08-26T17:00:55.354634Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T17:01:02.354567Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/ast-parser.ts")}
+2025-08-26T17:01:02.354578Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T17:01:15.354607Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/ast-parser.ts")}
+2025-08-26T17:01:15.354674Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T17:01:24.054248Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/ast-parser.ts")}
+2025-08-26T17:01:24.054262Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T17:01:24.154829Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/ast-parser.ts")}
+2025-08-26T17:01:24.154844Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T17:01:24.154883Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-08-26T17:01:30.155106Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/symbol-indexer.ts")}
+2025-08-26T17:01:30.155126Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T17:01:36.455792Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/symbol-indexer.ts")}
+2025-08-26T17:01:36.455822Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T17:01:43.955256Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/symbol-indexer.ts")}
+2025-08-26T17:01:43.955268Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T17:01:52.955536Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/symbol-indexer.ts")}
+2025-08-26T17:01:52.955562Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T17:02:00.355845Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/symbol-indexer.ts")}
+2025-08-26T17:02:00.355931Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T17:02:09.455624Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/symbol-indexer.ts")}
+2025-08-26T17:02:09.455653Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T17:02:16.055047Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/symbol-indexer.ts")}
+2025-08-26T17:02:16.055056Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T17:02:22.455094Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/incremental-parser.ts")}
+2025-08-26T17:02:22.455114Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T17:02:29.955013Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/incremental-parser.ts")}
+2025-08-26T17:02:29.955028Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T17:02:36.655049Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/incremental-parser.ts")}
+2025-08-26T17:02:36.655066Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T17:02:36.655111Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-08-26T17:03:22.455754Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".kiro/specs/agentic-ide-forge/tasks.md")}
+2025-08-26T17:03:22.455808Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-08-26T17:03:38.556127Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".kiro/specs/agentic-ide-forge/tasks.md")}
+2025-08-26T17:03:38.556162Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-08-26T17:03:50.256910Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".kiro/specs/agentic-ide-forge/tasks.md")}
+2025-08-26T17:03:50.256972Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-08-26T17:03:50.355880Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".kiro/specs/agentic-ide-forge/tasks.md")}
+2025-08-26T17:03:50.355888Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-08-26T17:03:59.468555Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".kiro/specs/agentic-ide-forge/tasks.md")}
+2025-08-26T17:03:59.468569Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-08-26T17:04:23.354830Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/package.json")}
+2025-08-26T17:04:23.354851Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T17:04:49.856539Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/types.ts")}
+2025-08-26T17:04:49.856568Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T17:04:55.856136Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/vector-store.ts")}
+2025-08-26T17:04:55.856148Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T17:06:06.055524Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/vector-store.ts")}
+2025-08-26T17:06:06.055592Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T17:06:13.867681Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/code-chunker.ts")}
+2025-08-26T17:06:13.867696Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T17:07:18.456506Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/code-chunker.ts")}
+2025-08-26T17:07:18.456609Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T17:07:24.356520Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/embedding-service.ts")}
+2025-08-26T17:07:24.356532Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T17:07:59.556479Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/embedding-service.ts")}
+2025-08-26T17:07:59.556497Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T17:08:06.056042Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/hybrid-search.ts")}
+2025-08-26T17:08:06.056068Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T17:09:02.456828Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/hybrid-search.ts")}
+2025-08-26T17:09:02.456882Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T17:09:08.456475Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/semantic-search-engine.ts")}
+2025-08-26T17:09:08.456487Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T17:09:52.275239Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/semantic-search-engine.ts")}
+2025-08-26T17:09:52.275287Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T17:10:03.757226Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/index.ts")}
+2025-08-26T17:10:03.757408Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T17:10:10.257056Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/semantic-search.test.ts")}
+2025-08-26T17:10:10.257066Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T17:11:56.459289Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/semantic-search.test.ts")}
+2025-08-26T17:11:56.459313Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T17:12:09.163090Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("package-lock.json")}
+2025-08-26T17:12:09.163123Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-08-26T17:12:09.557515Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".husky/_/husky.sh"), AnchoredSystemPathBuf(".husky/_/.gitignore")}
+2025-08-26T17:12:09.557524Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-08-26T17:12:21.257256Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/vector-store.ts")}
+2025-08-26T17:12:21.257293Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T17:13:05.656956Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/semantic-search.test.ts")}
+2025-08-26T17:13:05.656976Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T17:13:24.658427Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/semantic-search.test.ts")}
+2025-08-26T17:13:24.658442Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T17:13:35.787344Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/semantic-search.test.ts")}
+2025-08-26T17:13:35.787354Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T17:13:49.459361Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/semantic-search.test.ts")}
+2025-08-26T17:13:49.459378Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T17:14:02.058851Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/semantic-search.test.ts")}
+2025-08-26T17:14:02.058878Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T17:14:11.458206Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/semantic-search.test.ts")}
+2025-08-26T17:14:11.458269Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T17:14:45.359015Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/semantic-search.test.ts")}
+2025-08-26T17:14:45.359057Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T17:14:51.859806Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/semantic-search.test.ts")}
+2025-08-26T17:14:51.859818Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T17:15:02.159338Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/semantic-search.test.ts")}
+2025-08-26T17:15:02.159353Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T17:15:57.078125Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/semantic-search.test.ts")}
+2025-08-26T17:15:57.078157Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T17:16:11.758551Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/semantic-search.test.ts")}
+2025-08-26T17:16:11.758593Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T17:17:13.259661Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/code-chunker.ts")}
+2025-08-26T17:17:13.259720Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T17:17:21.458180Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/code-chunker.ts")}
+2025-08-26T17:17:21.458191Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T17:17:31.659215Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/code-chunker.ts")}
+2025-08-26T17:17:31.659223Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T17:17:31.659254Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-08-26T17:17:37.859085Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/embedding-service.ts")}
+2025-08-26T17:17:37.859096Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T17:17:45.158925Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/embedding-service.ts")}
+2025-08-26T17:17:45.158935Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T17:17:50.059641Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/embedding-service.ts")}
+2025-08-26T17:17:50.059672Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T17:17:56.159062Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/embedding-service.ts")}
+2025-08-26T17:17:56.159072Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T17:18:04.258539Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/vector-store.ts")}
+2025-08-26T17:18:04.258553Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T17:18:10.859469Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/vector-search-basic.test.ts")}
+2025-08-26T17:18:10.859485Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T17:18:29.768448Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/vector-search-basic.test.ts")}
+2025-08-26T17:18:29.768478Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T17:19:16.459186Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/code-chunker.ts")}
+2025-08-26T17:19:16.459205Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T17:19:32.559835Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/code-chunker.ts")}
+2025-08-26T17:19:32.559847Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T17:19:43.758945Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/vector-search-basic.test.ts")}
+2025-08-26T17:19:43.758970Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T17:20:04.860480Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/vector-search-basic.test.ts")}
+2025-08-26T17:20:04.860549Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T17:20:47.961136Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/README-vector-search.md")}
+2025-08-26T17:20:47.961160Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T17:21:16.260293Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/README-vector-search.md")}
+2025-08-26T17:21:16.260313Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T17:21:22.794166Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".kiro/specs/agentic-ide-forge/tasks.md")}
+2025-08-26T17:21:22.794195Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-08-26T17:21:38.660922Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".kiro/specs/agentic-ide-forge/tasks.md")}
+2025-08-26T17:21:38.660971Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-08-26T17:22:02.659901Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".kiro/specs/agentic-ide-forge/tasks.md")}
+2025-08-26T17:22:02.659947Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-08-26T17:22:02.758333Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".kiro/specs/agentic-ide-forge/tasks.md")}
+2025-08-26T17:22:02.758342Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-08-26T17:22:13.770775Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".kiro/specs/agentic-ide-forge/tasks.md")}
+2025-08-26T17:22:13.770872Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-08-26T17:22:45.057535Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/context-retrieval.ts")}
+2025-08-26T17:22:45.057723Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T17:23:58.162832Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/context-retrieval.ts")}
+2025-08-26T17:23:58.163398Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T17:24:04.757750Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/citation-manager.ts")}
+2025-08-26T17:24:04.757772Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T17:25:29.158113Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/citation-manager.ts")}
+2025-08-26T17:25:29.158203Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T17:26:19.558646Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/citation-manager.ts")}
+2025-08-26T17:26:19.558736Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T17:26:26.759011Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/context-window.ts")}
+2025-08-26T17:26:26.759021Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T17:27:00.758633Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/context-window.ts")}
+2025-08-26T17:27:00.758655Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T17:28:17.260257Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/context-window.ts")}
+2025-08-26T17:28:17.260307Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T17:28:24.259301Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/context-retrieval.test.ts")}
+2025-08-26T17:28:24.259310Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T17:29:10.059394Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/context-retrieval.test.ts")}
+2025-08-26T17:29:10.059447Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T17:29:14.967945Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/citation-manager.test.ts")}
+2025-08-26T17:29:14.967957Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T17:29:51.460121Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/citation-manager.test.ts")}
+2025-08-26T17:29:51.460142Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T17:30:10.261346Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/context-window.test.ts")}
+2025-08-26T17:30:10.261380Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T17:30:53.365411Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/context-window.test.ts")}
+2025-08-26T17:30:53.365469Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T17:31:02.660750Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/index.ts")}
+2025-08-26T17:31:02.661155Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T17:42:12.093197Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/context-retrieval.test.ts")}
+2025-08-26T17:42:12.094074Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T17:42:12.186984Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/context-retrieval.test.ts")}
+2025-08-26T17:42:12.186997Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T17:42:12.187359Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-08-26T17:43:27.887289Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/citation-manager.ts")}
+2025-08-26T17:43:27.887329Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T17:44:02.286098Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/citation-manager.ts")}
+2025-08-26T17:44:02.286133Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T17:44:38.285941Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/context-window.ts")}
+2025-08-26T17:44:38.285962Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T17:44:58.085094Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/context-window.test.ts")}
+2025-08-26T17:44:58.085135Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T17:45:06.387235Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/context-window.test.ts")}
+2025-08-26T17:45:06.387246Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T17:45:12.587324Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/context-window.test.ts")}
+2025-08-26T17:45:12.587380Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T17:45:25.385856Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/context-window.ts")}
+2025-08-26T17:45:25.385930Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T17:45:36.384930Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/context-window.ts")}
+2025-08-26T17:45:36.384954Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T17:45:41.985459Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/context-window.ts")}
+2025-08-26T17:45:41.985468Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T17:45:49.985697Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/context-window.test.ts")}
+2025-08-26T17:45:49.985720Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T17:45:55.788405Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/context-window.test.ts")}
+2025-08-26T17:45:55.788415Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T17:46:02.985268Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/context-window.test.ts")}
+2025-08-26T17:46:02.985290Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T17:46:11.284571Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/context-window.test.ts")}
+2025-08-26T17:46:11.284585Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T17:47:41.399925Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/context-window.test.ts")}
+2025-08-26T17:47:41.400207Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T17:47:49.001123Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/context-window.test.ts")}
+2025-08-26T17:47:49.001134Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T17:48:10.203815Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/context-window.ts")}
+2025-08-26T17:48:10.203887Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T17:48:17.406811Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/context-window.ts")}
+2025-08-26T17:48:17.406835Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T17:48:37.303879Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/context-window.test.ts")}
+2025-08-26T17:48:37.303902Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T17:49:07.204170Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/context-window.ts")}
+2025-08-26T17:49:07.204527Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T17:49:27.507498Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/context-window.test.ts")}
+2025-08-26T17:49:27.507530Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T17:49:54.405217Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/integration-example.ts")}
+2025-08-26T17:49:54.405262Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T17:50:20.103081Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/context/integration-example.ts")}
+2025-08-26T17:50:20.103111Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T17:50:27.916129Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".kiro/specs/agentic-ide-forge/tasks.md")}
+2025-08-26T17:50:27.916153Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-08-26T17:50:49.653300Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".kiro/specs/agentic-ide-forge/tasks.md")}
+2025-08-26T17:50:49.653322Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-08-26T17:51:03.128058Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".kiro/specs/agentic-ide-forge/tasks.md")}
+2025-08-26T17:51:03.128116Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-08-26T17:51:03.203333Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".kiro/specs/agentic-ide-forge/tasks.md")}
+2025-08-26T17:51:03.203350Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-08-26T17:51:11.304663Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".kiro/specs/agentic-ide-forge/tasks.md")}
+2025-08-26T17:51:11.304674Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-08-26T17:51:16.604439Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".kiro/specs/agentic-ide-forge/tasks.md")}
+2025-08-26T17:51:16.604454Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-08-26T17:51:35.803338Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/spec/index.ts"), AnchoredSystemPathBuf("packages/core/src/spec")}
+2025-08-26T17:51:35.803434Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T17:51:37.505853Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/spec/index.ts")}
+2025-08-26T17:51:37.505863Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T17:51:37.604257Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/spec/index.ts")}
+2025-08-26T17:51:37.604269Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T17:51:37.604308Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-08-26T17:51:42.703298Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/spec/templates/index.ts"), AnchoredSystemPathBuf("packages/core/src/spec/templates")}
+2025-08-26T17:51:42.703317Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T17:51:43.606904Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/spec/templates/index.ts")}
+2025-08-26T17:51:43.606914Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T17:51:48.610599Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/spec/validators/index.ts"), AnchoredSystemPathBuf("packages/core/src/spec/validators")}
+2025-08-26T17:51:48.621626Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T17:51:49.703996Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/spec/validators/index.ts")}
+2025-08-26T17:51:49.704004Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T17:51:55.303417Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/spec/templates/requirements-templates.ts")}
+2025-08-26T17:51:55.303434Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T17:52:35.403206Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/spec/templates/requirements-templates.ts")}
+2025-08-26T17:52:35.403227Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T17:52:41.103522Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/spec/requirements-generator.ts")}
+2025-08-26T17:52:41.103538Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T17:54:21.704026Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/spec/requirements-generator.ts")}
+2025-08-26T17:54:21.704064Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T17:54:29.503804Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/spec/validators/requirements-validator.ts")}
+2025-08-26T17:54:29.503830Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T17:56:00.102991Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/spec/validators/requirements-validator.ts")}
+2025-08-26T17:56:00.103010Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T17:56:07.402106Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/spec/requirements-generator.test.ts")}
+2025-08-26T17:56:07.402132Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T17:57:35.203336Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/spec/requirements-generator.test.ts")}
+2025-08-26T17:57:35.203350Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T17:57:43.817313Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".kiro/specs/agentic-ide-forge/tasks.md")}
+2025-08-26T17:57:43.817333Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-08-26T17:57:49.814851Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".kiro/specs/agentic-ide-forge/tasks.md")}
+2025-08-26T17:57:49.820855Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-08-26T17:57:55.303248Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/spec/templates/design-templates.ts")}
+2025-08-26T17:57:55.303264Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T17:58:12.201870Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/spec/templates/design-templates.ts")}
+2025-08-26T17:58:12.201887Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T17:58:35.503089Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/spec/templates/design-templates.ts")}
+2025-08-26T17:58:35.503113Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T17:58:40.403022Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/spec/design-generator.ts")}
+2025-08-26T17:58:40.403033Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T17:58:56.012552Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/spec/design-generator.ts")}
+2025-08-26T17:58:56.012578Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T17:59:38.303055Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/spec/design-generator.ts")}
+2025-08-26T17:59:38.303079Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T17:59:43.607781Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/spec/validators/design-validator.ts")}
+2025-08-26T17:59:43.607806Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T18:00:29.702752Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/spec/validators/design-validator.ts")}
+2025-08-26T18:00:29.702779Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T18:00:35.903350Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/spec/design-generator.test.ts")}
+2025-08-26T18:00:35.903360Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T18:01:39.702603Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/spec/design-generator.test.ts")}
+2025-08-26T18:01:39.702621Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T18:02:00.311283Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".kiro/specs/agentic-ide-forge/tasks.md")}
+2025-08-26T18:02:00.311987Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-08-26T18:02:06.902292Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".kiro/specs/agentic-ide-forge/tasks.md")}
+2025-08-26T18:02:06.902325Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-08-26T18:02:15.503915Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/spec/templates/task-templates.ts")}
+2025-08-26T18:02:15.503931Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T18:02:46.301931Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/spec/templates/task-templates.ts")}
+2025-08-26T18:02:46.301988Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T18:02:51.704678Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/spec/task-generator.ts")}
+2025-08-26T18:02:51.704694Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T18:03:07.712509Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/spec/task-generator.ts")}
+2025-08-26T18:03:07.712543Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T18:04:13.616572Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/spec/task-generator.ts")}
+2025-08-26T18:04:13.616600Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T18:04:19.117614Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/spec/validators/task-validator.ts")}
+2025-08-26T18:04:19.117630Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T18:05:33.429244Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/spec/validators/task-validator.ts")}
+2025-08-26T18:05:33.430544Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T18:05:39.198951Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/spec/task-generator.test.ts")}
+2025-08-26T18:05:39.198961Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T18:06:52.507397Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/spec/task-generator.test.ts")}
+2025-08-26T18:06:52.507420Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T18:06:59.723717Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/spec/spec-engine.ts")}
+2025-08-26T18:06:59.723733Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T18:07:38.600538Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/spec/spec-engine.ts")}
+2025-08-26T18:07:38.600650Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T18:07:44.800304Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/spec/spec-engine.test.ts")}
+2025-08-26T18:07:44.800312Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T18:08:54.500988Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/spec/spec-engine.test.ts")}
+2025-08-26T18:08:54.501006Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))
+2025-08-26T18:09:08.319249Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages/core/src/index.ts")}
+2025-08-26T18:09:08.319314Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@forge/core"), path: AnchoredSystemPathBuf("packages/core") }}))

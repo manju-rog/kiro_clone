@@ -1,0 +1,42 @@
+syntax = "proto3";
+
+package orchestrator;
+
+service OrchestratorService {
+  rpc ExecuteTask(ExecuteTaskRequest) returns (ExecuteTaskResponse);
+  rpc GetTaskStatus(GetTaskStatusRequest) returns (GetTaskStatusResponse);
+  rpc StreamTaskUpdates(StreamTaskUpdatesRequest) returns (stream TaskUpdate);
+}
+
+message ExecuteTaskRequest {
+  string task_id = 1;
+  string session_id = 2;
+  map<string, string> parameters = 3;
+}
+
+message ExecuteTaskResponse {
+  string task_id = 1;
+  string status = 2;
+  string result = 3;
+}
+
+message GetTaskStatusRequest {
+  string task_id = 1;
+}
+
+message GetTaskStatusResponse {
+  string task_id = 1;
+  string status = 2;
+  double progress = 3;
+}
+
+message StreamTaskUpdatesRequest {
+  string task_id = 1;
+}
+
+message TaskUpdate {
+  string task_id = 1;
+  string status = 2;
+  double progress = 3;
+  string message = 4;
+}

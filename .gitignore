@@ -49,3 +49,6 @@ temp/
 *.db
 *.sqlite
 *.sqlite3
+
+# Turbo cache
+.turbo/

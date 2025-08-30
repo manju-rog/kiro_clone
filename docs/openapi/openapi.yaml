@@ -1,0 +1,134 @@
+openapi: 3.0.3
+info:
+  title: Forge Orchestrator API
+  version: 0.1.0
+servers:
+  - url: http://localhost:3030
+paths:
+  /health:
+    get:
+      summary: Health check
+      responses:
+        '200':
+          description: OK
+  /api/v1/chat:
+    post:
+      summary: Send chat message
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                message:
+                  type: string
+                sessionId:
+                  type: string
+      responses:
+        '200':
+          description: Chat response
+  /api/specs:
+    get:
+      summary: List specs
+      responses:
+        '200':
+          description: Spec list
+    post:
+      summary: Create spec
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                prompt:
+                  type: string
+      responses:
+        '200':
+          description: Created
+  /api/tasks/{taskId}/execute:
+    post:
+      summary: Execute task
+      parameters:
+        - in: path
+          name: taskId
+          required: true
+          schema:
+            type: string
+      responses:
+        '200':
+          description: Execution queued
+  /api/patches/pending:
+    get:
+      summary: List pending patches
+      responses:
+        '200':
+          description: Patches
+  /api/patches/{patchId}/approve:
+    post:
+      summary: Approve patch
+      parameters:
+        - in: path
+          name: patchId
+          required: true
+          schema:
+            type: string
+      responses:
+        '200':
+          description: Approved
+  /api/patches/{patchId}/reject:
+    post:
+      summary: Reject patch
+      parameters:
+        - in: path
+          name: patchId
+          required: true
+          schema:
+            type: string
+      responses:
+        '200':
+          description: Rejected
+  /api/hooks:
+    get:
+      summary: List hooks
+      responses:
+        '200':
+          description: Hooks
+    post:
+      summary: Create hook
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+      responses:
+        '201':
+          description: Created
+  /api/hooks/{hookId}/test:
+    post:
+      summary: Dry-run a hook
+      parameters:
+        - in: path
+          name: hookId
+          required: true
+          schema:
+            type: string
+      responses:
+        '200':
+          description: Dry-run result
+  /api/telemetry:
+    get:
+      summary: Telemetry snapshot
+      responses:
+        '200':
+          description: Snapshot
+
+  /api/demo/todo:
+    post:
+      summary: Create demo Todo App spec and a pending code patch
+      responses:
+        '200':
+          description: Demo initialized

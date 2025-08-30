@@ -1,9 +1,5 @@
 // Model provider implementations
-export class AnthropicProvider {
-  name = 'anthropic';
-
-  async chat(_messages: unknown[]): Promise<unknown> {
-    // Placeholder implementation
-    return { content: 'Hello from Anthropic' };
-  }
-}
+export * from './anthropic.js';
+export * from './openai.js';
+export * from './google.js';
+export * from './ollama.js';
